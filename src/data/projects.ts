@@ -102,6 +102,14 @@ export const projects: readonly Project[] = [
     links: [{ label: 'Open scene', href: '/aircraft' }]
   },
   {
+    name: 'odgx',
+    kind: 'UI framework',
+    stack: 'Odin',
+    summary: 'A GPU-rendered, immediate-mode UI framework for Odin. It redraws only when something changes and draws with Direct3D 11, Metal, or OpenGL.',
+    glyph: 'odgx',
+    links: [{ label: 'Website', href: 'https://odgx.dev' }]
+  },
+  {
     name: 'Popcorn for TeamCity',
     kind: 'iOS app',
     stack: 'Swift',
