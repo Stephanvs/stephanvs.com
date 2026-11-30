@@ -43,6 +43,8 @@ export const projectGlyphs = {
   // A shell prompt that turns into a waveform.
   openspeak:
     '<path d="m3 13 11 11L3 35"/><rect x="20" y="18" width="4" height="12" rx="2"/><rect x="27" y="4" width="4" height="40" rx="2"/><rect x="34" y="11" width="4" height="26" rx="2"/><rect x="41" y="19" width="4" height="10" rx="2"/>',
+  // A window split into flex panels.
+  odgx: '<rect x="3" y="5" width="42" height="39" rx="4"/><path d="M3 14h42"/><rect x="8" y="19" width="10" height="20" rx="2"/><rect x="22" y="19" width="18" height="8" rx="2"/><rect x="22" y="31" width="18" height="8" rx="2"/>',
   // Added over removed.
   difftastic: '<path d="M20 3h8v9h9v8h-9v9h-8v-9h-9v-8h9z"/><rect x="11" y="36" width="26" height="8"/>',
   // A branch leaving the trunk for its own worktree.
