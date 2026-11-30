@@ -57,6 +57,14 @@ export const projects: readonly Project[] = [
     ]
   },
   {
+    name: 'odgx',
+    kind: 'UI framework',
+    stack: 'Odin',
+    summary: 'A GPU-rendered, immediate-mode UI framework for Odin. It redraws only when something changes and draws with Direct3D 11, Metal, or OpenGL.',
+    glyph: 'odgx',
+    links: [{ label: 'Website', href: 'https://odgx.dev' }]
+  },
+  {
     name: 'Difftastic',
     kind: 'Web app',
     stack: 'TypeScript',
@@ -100,14 +108,6 @@ export const projects: readonly Project[] = [
     summary: 'Look out from seat 18A on a flight across the Pacific. Drag to look around and scroll to zoom.',
     glyph: 'aircraft',
     links: [{ label: 'Open scene', href: '/aircraft' }]
-  },
-  {
-    name: 'odgx',
-    kind: 'UI framework',
-    stack: 'Odin',
-    summary: 'A GPU-rendered, immediate-mode UI framework for Odin. It redraws only when something changes and draws with Direct3D 11, Metal, or OpenGL.',
-    glyph: 'odgx',
-    links: [{ label: 'Website', href: 'https://odgx.dev' }]
   },
   {
     name: 'Popcorn for TeamCity',
