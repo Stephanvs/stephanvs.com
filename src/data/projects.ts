@@ -34,6 +34,17 @@ export const projects: readonly Project[] = [
     links: [{ label: 'Website', href: 'https://canopy.party' }]
   },
   {
+    name: 'Gutted',
+    kind: 'Reverse engineering toolkit',
+    stack: 'Blood',
+    summary: 'Explore a compiled program without its source code. Gutted finds functions and disassembles ELF, PE, and Mach-O binaries.',
+    glyph: 'gutted',
+    links: [
+      { label: 'Website', href: 'https://gutted.dev' },
+      { label: 'GitHub', href: 'https://github.com/Stephanvs/gutted' }
+    ]
+  },
+  {
     name: 'Archevolt',
     kind: '.NET library',
     stack: 'C#',
