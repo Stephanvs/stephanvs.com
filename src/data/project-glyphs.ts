@@ -25,6 +25,15 @@ const right: Point = [39, 19];
 const shared: Point = [24, 29];
 
 export const projectGlyphs = {
+  // An anatomical heart with an aortic arch and branching coronary vessels.
+  gutted: [
+    '<g transform="translate(0 1) scale(.86)">',
+    '<path d="M11 14C5 17 5 26 10 31C15 36 25 40 33 40C38 40 39 34 38 27C37 21 34 17 30 15"/>',
+    '<path d="M11 14L9 6L14 5L16 13M15 17C14 12 16 9 19 7L18 3L21 2L22 6L25 5V1H28V6L31 7L33 3L36 5L34 9Q36 11 36 14"/>',
+    '<path d="M21 15C21 10 28 9 30 13M17 22C22 21 22 17 25 15C29 12 35 14 39 11L41 16C36 19 30 17 28 20L25 24"/>',
+    '<path d="M11 14C17 11 22 16 20 20M7 25Q12 21 17 22Q23 22 26 25C29 29 28 34 34 38M26 25Q30 22 35 23M29 32L23 30L20 27M23 30L18 31M28 28L32 29L35 32"/>',
+    '</g>'
+  ].join(''),
   // A call graph: two callers that share a callee.
   canopy: graph(
     [
